@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Toronto Gothic", "Toronto Gothic Fallback";
+    font-weight: 400;
+}
